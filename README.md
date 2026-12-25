@@ -2,14 +2,14 @@
 
 # NL Learning
 
-### Học tiếng Anh 30 giây, mỗi 25 phút, không cần cố
+### Học tiếng Anh giao tiếp 30 giây, mỗi 25 phút, không cần cố
 
 Không phải mở app, không phải nhớ lịch học. Cứ ngồi máy tính khoảng 25 phút,
 màn hình sẽ hỏi bạn **một câu tiếng Anh**. Trả lời đúng là dùng máy tiếp.
 
 **[⬇ Tải bản cài cho Windows](https://github.com/NGuyEnLy197/nl-learning-releases/releases/latest/download/NL-Learning-Setup.exe)**
 
-Windows 10 / 11 · Miễn phí · Bản cài khoảng 6 MB · Tự cập nhật
+Tiếng Anh giao tiếp · Windows 10 / 11 · Miễn phí · Bản cài khoảng 6 MB · Tự cập nhật
 
 🌐 **[Trang chủ: nguyenly197.github.io](https://nguyenly197.github.io)** · [Xem thành tích của tôi](https://nguyenly197.github.io/thanh-tich.html)
 
@@ -25,6 +25,10 @@ Bạn đã từng tải app học tiếng Anh, học hăng 3 ngày rồi bỏ?
 
 NL Learning làm ngược lại: **bạn không cần nhớ đến việc học, việc học tự tìm đến bạn.**
 Mỗi lần chỉ mất khoảng 30 giây, chen vào lúc bạn vừa xong một việc, rồi để bạn làm tiếp.
+
+> **NL Learning dạy tiếng Anh giao tiếp, không dành cho luyện thi.**
+> Nội dung là những câu bạn thật sự dùng khi viết email, đi họp, nhắn tin, gọi món, hỏi đường.
+> App không có dạng đề hay mẹo làm bài IELTS, TOEIC. Nếu bạn đang cần luyện đề cấp tốc, hãy dùng thêm tài liệu luyện thi chuyên biệt.
 
 ## Cách hoạt động
 
@@ -81,6 +85,13 @@ App nằm gọn ở khay đồng hồ góc phải, và tự chạy khi bật má
 [Các bản phát hành](https://github.com/NGuyEnLy197/nl-learning-releases/releases/latest). File lớn hơn nhưng có sẵn đủ thứ cần thiết.
 
 ## Câu hỏi thường gặp
+
+<details>
+<summary><b>App có giúp ôn thi IELTS, TOEIC không?</b></summary>
+
+Không. NL Learning dạy **tiếng Anh giao tiếp** cho công việc và đời sống. Câu hỏi không theo dạng đề thi.
+Vốn từ và ngữ pháp học được vẫn có ích khi đi thi, nhưng muốn luyện đề thì bạn nên dùng thêm tài liệu luyện thi.
+</details>
 
 <details>
 <summary><b>Sao Windows lại cảnh báo "Windows protected your PC"?</b></summary>
