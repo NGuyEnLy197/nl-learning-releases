@@ -11,6 +11,8 @@ màn hình sẽ hỏi bạn **một câu tiếng Anh**. Trả lời đúng là d
 
 Windows 10 / 11 · Miễn phí · Bản cài khoảng 6 MB · Tự cập nhật
 
+🌐 **[Trang chủ: nguyenly197.github.io](https://nguyenly197.github.io)** · [Xem thành tích của tôi](https://nguyenly197.github.io/thanh-tich.html)
+
 <img src="https://github.com/NGuyEnLy197/nl-learning-releases/releases/download/screenshots/1-cau-hoi.png" alt="Màn hình câu hỏi của NL Learning hiện trên nền làm việc đã làm mờ" width="860">
 
 </div>
