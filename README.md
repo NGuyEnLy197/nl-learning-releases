@@ -11,7 +11,7 @@ màn hình sẽ hỏi bạn **một câu tiếng Anh**. Trả lời đúng là d
 
 Windows 10 / 11 · Miễn phí · Bản cài khoảng 6 MB · Tự cập nhật
 
-<img src="screenshots/1-cau-hoi.png" alt="Màn hình câu hỏi của NL Learning hiện trên nền làm việc đã làm mờ" width="860">
+<img src="https://github.com/NGuyEnLy197/nl-learning-releases/releases/download/screenshots/1-cau-hoi.png" alt="Màn hình câu hỏi của NL Learning hiện trên nền làm việc đã làm mờ" width="860">
 
 </div>
 
@@ -37,12 +37,12 @@ Vì trả lời đúng ngay luôn là đường nhanh nhất, sau vài tuần b�
 
 <table>
 <tr>
-<td width="50%"><img src="screenshots/2-bai-hoc.png" alt="Bài giảng khi trả lời sai"><br><b>Trả lời sai thì được giảng kỹ</b><br>Kể lại tình huống, vì sao nói vậy, câu sai và câu đúng đặt cạnh nhau, rồi đọc to vài câu ví dụ.</td>
-<td width="50%"><img src="screenshots/3-tom-tat.png" alt="Thẻ tóm tắt sau mỗi câu"><br><b>Đúng hay sai đều có tóm tắt</b><br>Từ này nghĩa là gì, dùng khi nào; ngữ pháp này gồm những phần nào, vì sao dùng. Lỡ đoán bừa mà đúng thì vẫn hiểu bài.</td>
+<td width="50%"><img src="https://github.com/NGuyEnLy197/nl-learning-releases/releases/download/screenshots/2-bai-hoc.png" alt="Bài giảng khi trả lời sai"><br><b>Trả lời sai thì được giảng kỹ</b><br>Kể lại tình huống, vì sao nói vậy, câu sai và câu đúng đặt cạnh nhau, rồi đọc to vài câu ví dụ.</td>
+<td width="50%"><img src="https://github.com/NGuyEnLy197/nl-learning-releases/releases/download/screenshots/3-tom-tat.png" alt="Thẻ tóm tắt sau mỗi câu"><br><b>Đúng hay sai đều có tóm tắt</b><br>Từ này nghĩa là gì, dùng khi nào; ngữ pháp này gồm những phần nào, vì sao dùng. Lỡ đoán bừa mà đúng thì vẫn hiểu bài.</td>
 </tr>
 <tr>
-<td width="50%"><img src="screenshots/5-thanh-tich.png" alt="Trang thành tích"><br><b>Thành tích và chuỗi ngày học</b><br>Cúp tuần, cúp tháng, chuỗi ngày học liên tục, lời khen theo đúng kết quả của bạn.</td>
-<td width="50%"><img src="screenshots/4-tong-quan.png" alt="Trang tổng quan"><br><b>Tổng quan</b><br>Bao lâu nữa đến câu tiếp theo, hôm nay học được bao nhiêu, tạm dừng khi cần.</td>
+<td width="50%"><img src="https://github.com/NGuyEnLy197/nl-learning-releases/releases/download/screenshots/5-thanh-tich.png" alt="Trang thành tích"><br><b>Thành tích và chuỗi ngày học</b><br>Cúp tuần, cúp tháng, chuỗi ngày học liên tục, lời khen theo đúng kết quả của bạn.</td>
+<td width="50%"><img src="https://github.com/NGuyEnLy197/nl-learning-releases/releases/download/screenshots/4-tong-quan.png" alt="Trang tổng quan"><br><b>Tổng quan</b><br>Bao lâu nữa đến câu tiếp theo, hôm nay học được bao nhiêu, tạm dừng khi cần.</td>
 </tr>
 </table>
 
